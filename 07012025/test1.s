@@ -1,0 +1,3 @@
+MOV R0, #5
+MOV R1, #5
+ADD R2, R1, R0

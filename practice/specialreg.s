@@ -1,0 +1,7 @@
+MOV R1, #21
+ADD R1,R1,#5
+BX LOL
+LOL: 
+    MRS r0, CPSR
+
+swi 0x011
